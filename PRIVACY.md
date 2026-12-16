@@ -1,6 +1,6 @@
-# Privacy Policy / Política de Privacidad
+# Privacy Policy / Política de Privacidad / Política de Privacidade
 
-Last updated: 2026-12-15 / Última actualización: 2026-12-15
+Last updated: 2026-12-15 / Última actualización: 2026-12-15 / Última atualização: 2026-12-15
 
 ## English
 
@@ -41,3 +41,23 @@ TopoDigitalPro es un plugin para AutoCAD y Civil 3D publicado por TopoDigitalPro
 **Tus derechos.** De acuerdo con la Ley 1581 de 2012 de Colombia (protección de datos personales), puedes conocer, actualizar, rectificar y pedir la supresión de los datos asociados a tu licencia, y revocar tu autorización. Para ejercer estos derechos escribe a <topodigitalpro@gmail.com> indicando tu HWID o código de activación para ubicar tu registro.
 
 **Cambios.** Si cambiamos la forma en que usamos los datos, actualizaremos esta página y la fecha de arriba.
+
+## Português
+
+O TopoDigitalPro é um plugin para AutoCAD e Civil 3D publicado por TopoDigitalPro, Colômbia (contato: <topodigitalpro@gmail.com>).
+
+**Seus desenhos.** O plugin é executado no seu computador, dentro do AutoCAD ou do Civil 3D. Seus desenhos, coordenadas, plantas, dados de imóveis e proprietários, nomes de arquivos e os relatórios que você gera não são enviados aos nossos servidores nem a terceiros. Todo esse processamento ocorre no seu equipamento.
+
+**Dados de licença.** Para gerenciar o período de teste e as licenças, o plugin gera um identificador do equipamento (HWID), uma impressão digital calculada a partir de componentes da máquina. O HWID e, se o equipamento estiver ativado, o código de ativação são enviados a um serviço de verificação que operamos com Google Apps Script e Google Sheets. Na versão de teste também são enviados a data e a hora do primeiro uso e um valor aleatório de segurança. Guardamos o HWID, o código de ativação, as datas da primeira e da última consulta e o número de consultas, apenas para verificar licenças, evitar o uso não autorizado e controlar a duração do teste. O plugin também guarda no seu equipamento arquivos de licença, preferências e diagnóstico (em %APPDATA%\TopoDigitalPro, %LOCALAPPDATA%\TopoDigitalPro\cache e uma chave do registro do usuário do Windows); eles não são enviados automaticamente.
+
+**Como a verificação da licença se conecta.** A consulta da licença normalmente é feita pelo próprio processo do AutoCAD. Se o seu computador (antivírus, firewall ou política de segurança) impedir que o AutoCAD se conecte, o plugin poderá, depois de avisar você, repetir a mesma consulta usando o Microsoft Edge WebView2, um componente do Windows que o plugin já usa nas suas próprias janelas. Essa consulta vai somente ao mesmo serviço de verificação descrito acima, com os mesmos dados e nenhum outro. O plugin não altera as configurações do seu firewall, antivírus, rede nem do Autodesk. O WebView2 guarda seus dados locais de navegação em %LOCALAPPDATA%\TopoDigitalPro\WebView2Lic, que não são enviados a lugar nenhum; o Google, como qualquer site, recebe seu endereço IP de acordo com a própria política de privacidade. Se você executar o comando de diagnóstico TPDLICDIAG, o plugin lê (somente leitura) se uma regra do Firewall do Windows bloqueia a conexão de saída do AutoCAD e mostra o resultado na sua tela; esse resultado não é enviado a nós.
+
+**Atualizações.** O plugin consulta o serviço público do GitHub (api.github.com) para saber se existe uma nova versão. A consulta inclui o nome e a versão do plugin. Não enviamos nenhum dado pessoal; o GitHub, como qualquer site, recebe seu endereço IP de acordo com a própria política de privacidade.
+
+**Pagamentos e doações.** Os botões de ajuda, redes sociais, WhatsApp e pagamento (por exemplo, PayPal) abrem o navegador somente quando você clica neles. Os pagamentos e as doações são processados pelo PayPal. O TopoDigitalPro não recebe nem guarda os dados do seu cartão.
+
+**Compartilhamento.** Não vendemos seus dados nem os compartilhamos com terceiros para fins comerciais ou publicitários. Os únicos provedores envolvidos são o Google (serviço de verificação de licenças) e o GitHub (atualizações).
+
+**Seus direitos.** Conforme a Lei 1581 de 2012 da Colômbia (proteção de dados pessoais), você pode conhecer, atualizar, retificar e solicitar a exclusão dos dados associados à sua licença, e revogar sua autorização. Para exercer esses direitos, escreva para <topodigitalpro@gmail.com> informando seu HWID ou código de ativação, para localizarmos seu registro.
+
+**Alterações.** Se mudarmos a forma como usamos os dados, atualizaremos esta página e a data acima.
