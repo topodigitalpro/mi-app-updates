@@ -122,6 +122,65 @@ These terms are governed by the laws of Colombia. Before taking any formal actio
 
 We may update these terms. The current version is the one published on this page, with its "Last updated" date.
 
-## 12. Changes to these terms
+---
 
-We may update these terms. The current version is the one published on this page, with its "Last updated" date.
+# Termos de Uso — TopoDigitalPro
+
+Última atualização: 15 de dezembro de 2026
+
+Ao instalar ou usar o TopoDigitalPro (o "plugin"), você aceita estes termos. Se não concordar, não o instale nem o utilize.
+
+## 1. O que é o TopoDigitalPro
+
+O TopoDigitalPro é um complemento para AutoCAD e Civil 3D que auxilia em trabalhos de topografia e levantamentos de imóveis. É distribuído por **TopoDigitalPro**, Colômbia. Contato: **topodigitalpro@gmail.com**.
+
+## 2. Licença de uso
+
+Concedemos a você uma licença pessoal, não exclusiva e intransferível para usar o plugin no equipamento em que você o ativar. A licença fica associada ao identificador desse equipamento (HWID). Para usá-lo em outro equipamento, você deve solicitar uma nova ativação.
+
+## 3. Versão de teste e ativação
+
+- A versão de teste tem duração limitada e pode ter funções restritas.
+- Para continuar após o período de teste, você precisa de um código de ativação.
+- O plugin verifica a licença conectando-se a um serviço externo, conforme explicado na [Política de Privacidade](PRIVACY.md). Sem conexão com a internet, a verificação pode falhar. Se o AutoCAD não conseguir se conectar, o plugin poderá tentar a mesma consulta por meio do Microsoft Edge WebView2, somente para esse serviço e sem alterar as configurações do seu equipamento (veja a Política de Privacidade).
+
+## 4. O que você não pode fazer
+
+- Copiar, distribuir, vender, alugar ou compartilhar o plugin ou o seu código de ativação.
+- Tentar burlar, alterar ou desativar a verificação da licença ou o período de teste.
+- Descompilar, desmontar ou tentar obter o código-fonte do plugin, exceto quando a lei permitir expressamente.
+- Usar o plugin para atividades ilegais.
+
+Se você descumprir estas regras, poderemos suspender ou revogar sua licença sem reembolso.
+
+## 5. Sua responsabilidade profissional
+
+O TopoDigitalPro é uma ferramenta de apoio. **Os resultados que ele gera (áreas, divisas, coordenadas, quadros, relatórios, plantas, arquivos de intercâmbio) devem ser revisados e validados por um profissional competente antes de serem usados em trâmites, escrituras, registros ou decisões.** A responsabilidade pelo trabalho que você entrega a terceiros é sua.
+
+## 6. Atualizações
+
+Podemos publicar atualizações que corrijam erros ou acrescentem funções. O plugin pode avisar você quando houver uma nova versão. Podemos alterar ou retirar funções ao longo do tempo.
+
+## 7. Propriedade intelectual
+
+O plugin, seu código, seu nome e sua documentação pertencem ao TopoDigitalPro. A licença não transfere a você nenhuma propriedade sobre eles. **Seus arquivos, desenhos e dados são seus**; não reivindicamos nenhum direito sobre eles.
+
+## 8. Sem garantia
+
+O plugin é fornecido "como está". Fazemos o possível para que funcione bem, mas não garantimos que esteja livre de erros, que funcione sem interrupções nem que seja compatível com todas as versões do AutoCAD, do Civil 3D ou do Windows.
+
+## 9. Limitação de responsabilidade
+
+Na medida em que a lei permitir, não somos responsáveis por perdas indiretas, lucros cessantes, perda de dados ou prejuízos decorrentes do uso do plugin ou de resultados não verificados. Nossa responsabilidade total não excederá o valor que você pagou pela licença. Isso não limita os direitos que a lei colombiana reconhece a você como consumidor.
+
+## 10. Rescisão
+
+Você pode deixar de usar o plugin a qualquer momento, desinstalando-o. Podemos encerrar sua licença se você descumprir estes termos.
+
+## 11. Lei aplicável
+
+Estes termos são regidos pelas leis da Colômbia. Antes de recorrer a um processo formal, vamos tentar resolver qualquer divergência escrevendo para **topodigitalpro@gmail.com**.
+
+## 12. Alterações nestes termos
+
+Podemos atualizar estes termos. A versão em vigor é a publicada nesta página, com a data de "Última atualização".
