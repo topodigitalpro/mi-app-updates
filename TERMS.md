@@ -1,6 +1,6 @@
 # Términos de Uso — TopoDigitalPro
 
-Última actualización: 10 de octubre de 2026
+Última actualización: 15 de diciembre de 2026
 
 Al instalar o usar TopoDigitalPro (el "plugin") aceptas estos términos. Si no estás de acuerdo, no lo instales ni lo uses.
 
@@ -16,7 +16,7 @@ Te otorgamos una licencia personal, no exclusiva e intransferible para usar el p
 
 - La versión de prueba tiene una duración limitada y puede tener funciones restringidas.
 - Para continuar después de la prueba necesitas un código de activación.
-- El plugin verifica la licencia conectándose a un servicio externo, tal como se explica en la [Política de Privacidad](PRIVACY.md). Sin conexión a internet, la verificación puede fallar.
+- El plugin verifica la licencia conectándose a un servicio externo, tal como se explica en la [Política de Privacidad](PRIVACY.md). Sin conexión a internet, la verificación puede fallar. Si AutoCAD no puede conectarse, el plugin puede intentar la misma consulta mediante Microsoft Edge WebView2, solo hacia ese servicio y sin cambiar la configuración de tu equipo (ver la Política de Privacidad).
 
 ## 4. Lo que no puedes hacer
 
@@ -63,7 +63,7 @@ Podemos actualizar estos términos. La versión vigente es la publicada en esta 
 
 # Terms of Use — TopoDigitalPro
 
-Last updated: October 10, 2026
+Last updated: December 15, 2026
 
 By installing or using TopoDigitalPro (the "plugin") you accept these terms. If you do not agree, do not install or use it.
 
@@ -79,7 +79,7 @@ We grant you a personal, non-exclusive, non-transferable license to use the plug
 
 - The trial version lasts for a limited time and may have restricted features.
 - To continue after the trial you need an activation code.
-- The plugin verifies the license by connecting to an external service, as explained in the [Privacy Policy](PRIVACY.md). Without an internet connection, verification may fail.
+- The plugin verifies the license by connecting to an external service, as explained in the [Privacy Policy](PRIVACY.md). Without an internet connection, verification may fail. If AutoCAD cannot connect, the plugin may try the same request through Microsoft Edge WebView2, only to that service and without changing your computer's settings (see the Privacy Policy).
 
 ## 4. What you may not do
 
@@ -117,6 +117,10 @@ You may stop using the plugin at any time by uninstalling it. We may terminate y
 ## 11. Governing law
 
 These terms are governed by the laws of Colombia. Before taking any formal action, let us try to resolve any dispute by writing to **topodigitalpro@gmail.com**.
+
+## 12. Changes to these terms
+
+We may update these terms. The current version is the one published on this page, with its "Last updated" date.
 
 ## 12. Changes to these terms
 
